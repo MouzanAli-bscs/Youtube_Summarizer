@@ -10,7 +10,7 @@ st.caption('Summarize videos and ask follow-up questions.')
 st.sidebar.header('⚙️ Configuration')
 api_key = st.sidebar.text_input('Enter your Groq API key', type='password')
 st.sidebar.markdown('[Get a free Groq API key](https://console.groq.com/keys)')
-model = st.sidebar.text_input('Groq model', 'llama-3.3-70b-versatile')
+model = st.sidebar.text_input('Groq model', 'openai/gpt-oss-120b')
 
 for key, default in [('transcript', ''), ('summary', ''), ('messages', [])]:
     if key not in st.session_state:
